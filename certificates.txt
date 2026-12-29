@@ -1,0 +1,19 @@
+Violations: P(T_{h+1} <= t) < P(T_h <= t). Decimals are cut off, signs are exact.
+(2, 2, 1, 1) h 29 -> 30 t 4  0.967656658738  0.967653640456 difference -3.0183e-06 | given 0 or 1 survivors, h samples:  0.9620  0.9880
+(3, 3, 1) h 33 -> 34 t 2  0.554813560610  0.554809297021 difference -4.2636e-06 | given 0 or 1 survivors, h samples:  0.5545  0.5896
+(3, 3, 1, 1) h 23 -> 24 t 4  0.953937966828  0.953923188147 difference -1.4779e-05 | given 0 or 1 survivors, h samples:  0.9527  0.9665
+(3, 3, 2) h 258 -> 259 t 2  0.729358451299  0.729350146740 difference -8.3046e-06 | given 0 or 1 survivors, h samples:  0.7286  0.9356
+The two largest drops found by search.py, for four and for three opinions
+(2, 2, 1, 1) h 43 -> 44 t 3  0.905953432710  0.905616333912 difference -3.3710e-04
+(3, 3, 2) h 75 -> 76 t 3  0.925541197357  0.925332840478 difference -2.0836e-04
+Expected time
+(2, 2, 1, 1) h 53 -> 54  2.422023621  2.422081687 difference 5.8066e-05
+(3, 3, 1, 1) h 43 -> 44  2.558994792  2.558996470 difference 1.6782e-06
+Controls that must show no violation
+(3, 3, 2) h 3 -> 4 t 2  0.051115068527  0.066064914437 larger
+(3, 3, 1, 1) h 24 -> 25 t 4  0.953923188147  0.956992432119 larger
+(4, 4) h 29 -> 30 t 4  0.960569612287  0.960569612287 equal
+(4, 4) h 30 -> 31 t 4  0.960569612287  0.962305595597 larger
+(5, 3) h 4 -> 5 t 3  0.490002598534  0.698974773637 larger
+Other convention for ties, (2,2,1), one round, h = 4 and 5:  0.029052  0.027794
+The limit 1 - (35/128)(127/128) for (3,3,2), two rounds:  0.728698730468

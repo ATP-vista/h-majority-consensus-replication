@@ -1,0 +1,43 @@
+h 3 control: fifth polynomial negative somewhere same values as one_leader.py at 4 random points
+h 4 positive same values as one_leader.py at 4 random points
+h 5 positive 
+h 6 positive 
+h 7 positive 
+h 8 positive 
+h 9 positive 
+h 10 positive 
+h 11 positive 
+h 12 positive 
+h 13 positive 
+h 14 positive 
+h 15 positive 
+h 16 positive 
+h 17 positive same values as one_leader.py at 4 random points
+h 18 positive 
+h 19 positive 
+h 20 positive 
+h 21 positive 
+h 22 positive 
+h 23 positive 
+h 24 positive 
+h 25 positive 
+h 26 positive 
+h 27 positive 
+h 28 positive 
+h 29 positive 
+h 30 positive 
+h 31 positive 
+h 32 positive 
+h 33 positive 
+h 34 positive 
+h 35 positive 
+h 36 positive 
+h 37 positive 
+h 38 positive 
+h 39 positive 
+h 40 positive 
+h 41 positive 
+h 42 positive 
+h 43 positive 
+h 44 positive 
+h 45 positive same values as one_leader.py at 4 random points

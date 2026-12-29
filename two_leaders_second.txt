@@ -1,0 +1,21 @@
+h 5 same polynomials; conditions hold; S = M_h
+h 7 same polynomials; conditions hold; S = M_h
+h 9 same polynomials; conditions hold; S = M_h
+h 11 same polynomials; conditions hold; S = M_h
+h 13 same polynomials; conditions hold; S = M_h
+h 15 same polynomials; conditions hold; S = M_h
+h 17 same polynomials; conditions hold; S = M_h
+h 19 same polynomials; conditions hold; S = M_h
+h 21 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 23 same polynomials; conditions hold; S = M_h
+h 25 same polynomials; conditions hold; S = M_h
+h 27 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 29 same polynomials; conditions hold; S = M_h
+h 31 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 33 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 35 same polynomials; conditions hold; S = M_h
+h 37 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 39 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 41 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 43 same polynomials; conditions hold; S constant on [1/12, 1/5]
+h 45 same polynomials; conditions hold; S constant on [1/12, 1/5]
